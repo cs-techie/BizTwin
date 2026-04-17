@@ -1,0 +1,301 @@
+Date,Product_Name,Category,Quantity_Sold,Price,Stock_Left,Customer_Type
+2026-03-01,Milk,Dairy,34,50,292,Regular
+2026-03-01,Bread,Bakery,36,40,280,Regular
+2026-03-01,Rice,Grocery,36,60,281,Regular
+2026-03-01,Eggs,Dairy,50,6,297,Regular
+2026-03-01,Sugar,Grocery,41,45,299,Regular
+2026-03-01,Oil,Grocery,42,120,292,Walk-in
+2026-03-01,Biscuits,Snacks,34,20,282,Regular
+2026-03-01,Soap,Personal Care,50,35,282,Walk-in
+2026-03-01,Tea,Beverages,31,80,298,Walk-in
+2026-03-01,Coffee,Beverages,38,150,290,Walk-in
+2026-03-02,Milk,Dairy,47,50,283,Regular
+2026-03-02,Bread,Bakery,39,40,279,Regular
+2026-03-02,Rice,Grocery,51,60,284,Walk-in
+2026-03-02,Eggs,Dairy,46,6,290,Regular
+2026-03-02,Sugar,Grocery,46,45,286,Walk-in
+2026-03-02,Oil,Grocery,39,120,280,Regular
+2026-03-02,Biscuits,Snacks,51,20,288,Regular
+2026-03-02,Soap,Personal Care,40,35,293,Regular
+2026-03-02,Tea,Beverages,48,80,285,Walk-in
+2026-03-02,Coffee,Beverages,36,150,295,Walk-in
+2026-03-03,Milk,Dairy,52,50,275,Regular
+2026-03-03,Bread,Bakery,42,40,271,Regular
+2026-03-03,Rice,Grocery,53,60,282,Walk-in
+2026-03-03,Eggs,Dairy,48,6,284,Walk-in
+2026-03-03,Sugar,Grocery,36,45,287,Walk-in
+2026-03-03,Oil,Grocery,37,120,274,Walk-in
+2026-03-03,Biscuits,Snacks,49,20,278,Regular
+2026-03-03,Soap,Personal Care,45,35,279,Regular
+2026-03-03,Tea,Beverages,48,80,288,Regular
+2026-03-03,Coffee,Beverages,50,150,287,Walk-in
+2026-03-04,Milk,Dairy,49,50,275,Regular
+2026-03-04,Bread,Bakery,50,40,278,Regular
+2026-03-04,Rice,Grocery,37,60,282,Regular
+2026-03-04,Eggs,Dairy,39,6,265,Walk-in
+2026-03-04,Sugar,Grocery,37,45,276,Regular
+2026-03-04,Oil,Grocery,55,120,266,Regular
+2026-03-04,Biscuits,Snacks,45,20,271,Regular
+2026-03-04,Soap,Personal Care,41,35,281,Walk-in
+2026-03-04,Tea,Beverages,52,80,265,Walk-in
+2026-03-04,Coffee,Beverages,51,150,269,Walk-in
+2026-03-05,Milk,Dairy,38,50,273,Walk-in
+2026-03-05,Bread,Bakery,48,40,260,Regular
+2026-03-05,Rice,Grocery,44,60,279,Walk-in
+2026-03-05,Eggs,Dairy,49,6,271,Regular
+2026-03-05,Sugar,Grocery,48,45,274,Walk-in
+2026-03-05,Oil,Grocery,44,120,261,Walk-in
+2026-03-05,Biscuits,Snacks,47,20,279,Regular
+2026-03-05,Soap,Personal Care,43,35,274,Walk-in
+2026-03-05,Tea,Beverages,43,80,266,Regular
+2026-03-05,Coffee,Beverages,52,150,274,Walk-in
+2026-03-06,Milk,Dairy,53,50,259,Walk-in
+2026-03-06,Bread,Bakery,60,40,270,Walk-in
+2026-03-06,Rice,Grocery,44,60,255,Walk-in
+2026-03-06,Eggs,Dairy,49,6,274,Regular
+2026-03-06,Sugar,Grocery,47,45,272,Regular
+2026-03-06,Oil,Grocery,44,120,267,Walk-in
+2026-03-06,Biscuits,Snacks,49,20,262,Walk-in
+2026-03-06,Soap,Personal Care,46,35,262,Regular
+2026-03-06,Tea,Beverages,49,80,265,Regular
+2026-03-06,Coffee,Beverages,46,150,257,Regular
+2026-03-07,Milk,Dairy,58,50,263,Walk-in
+2026-03-07,Bread,Bakery,54,40,253,Regular
+2026-03-07,Rice,Grocery,47,60,251,Regular
+2026-03-07,Eggs,Dairy,51,6,253,Walk-in
+2026-03-07,Sugar,Grocery,49,45,261,Walk-in
+2026-03-07,Oil,Grocery,49,120,260,Regular
+2026-03-07,Biscuits,Snacks,62,20,256,Regular
+2026-03-07,Soap,Personal Care,62,35,259,Regular
+2026-03-07,Tea,Beverages,53,80,251,Regular
+2026-03-07,Coffee,Beverages,47,150,270,Regular
+2026-03-08,Milk,Dairy,63,50,260,Regular
+2026-03-08,Bread,Bakery,47,40,245,Regular
+2026-03-08,Rice,Grocery,57,60,250,Regular
+2026-03-08,Eggs,Dairy,57,6,247,Walk-in
+2026-03-08,Sugar,Grocery,51,45,249,Walk-in
+2026-03-08,Oil,Grocery,54,120,253,Walk-in
+2026-03-08,Biscuits,Snacks,57,20,247,Walk-in
+2026-03-08,Soap,Personal Care,63,35,253,Walk-in
+2026-03-08,Tea,Beverages,62,80,260,Walk-in
+2026-03-08,Coffee,Beverages,46,150,246,Regular
+2026-03-09,Milk,Dairy,59,50,244,Walk-in
+2026-03-09,Bread,Bakery,51,40,247,Walk-in
+2026-03-09,Rice,Grocery,58,60,258,Regular
+2026-03-09,Eggs,Dairy,66,6,246,Regular
+2026-03-09,Sugar,Grocery,64,45,246,Walk-in
+2026-03-09,Oil,Grocery,55,120,240,Walk-in
+2026-03-09,Biscuits,Snacks,64,20,260,Regular
+2026-03-09,Soap,Personal Care,65,35,260,Regular
+2026-03-09,Tea,Beverages,56,80,247,Walk-in
+2026-03-09,Coffee,Beverages,64,150,253,Walk-in
+2026-03-10,Milk,Dairy,58,50,241,Regular
+2026-03-10,Bread,Bakery,68,40,251,Walk-in
+2026-03-10,Rice,Grocery,48,60,250,Regular
+2026-03-10,Eggs,Dairy,67,6,255,Regular
+2026-03-10,Sugar,Grocery,62,45,255,Walk-in
+2026-03-10,Oil,Grocery,67,120,249,Walk-in
+2026-03-10,Biscuits,Snacks,63,20,243,Walk-in
+2026-03-10,Soap,Personal Care,64,35,244,Regular
+2026-03-10,Tea,Beverages,54,80,243,Walk-in
+2026-03-10,Coffee,Beverages,52,150,242,Regular
+2026-03-11,Milk,Dairy,56,50,243,Regular
+2026-03-11,Bread,Bakery,50,40,237,Regular
+2026-03-11,Rice,Grocery,59,60,240,Walk-in
+2026-03-11,Eggs,Dairy,55,6,231,Walk-in
+2026-03-11,Sugar,Grocery,63,45,240,Regular
+2026-03-11,Oil,Grocery,63,120,237,Walk-in
+2026-03-11,Biscuits,Snacks,67,20,243,Walk-in
+2026-03-11,Soap,Personal Care,62,35,237,Walk-in
+2026-03-11,Tea,Beverages,51,80,243,Regular
+2026-03-11,Coffee,Beverages,64,150,249,Walk-in
+2026-03-12,Milk,Dairy,52,50,231,Walk-in
+2026-03-12,Bread,Bakery,64,40,233,Walk-in
+2026-03-12,Rice,Grocery,69,60,228,Regular
+2026-03-12,Eggs,Dairy,59,6,245,Walk-in
+2026-03-12,Sugar,Grocery,64,45,231,Regular
+2026-03-12,Oil,Grocery,58,120,243,Walk-in
+2026-03-12,Biscuits,Snacks,62,20,225,Regular
+2026-03-12,Soap,Personal Care,70,35,225,Regular
+2026-03-12,Tea,Beverages,72,80,234,Walk-in
+2026-03-12,Coffee,Beverages,64,150,230,Walk-in
+2026-03-13,Milk,Dairy,65,50,229,Walk-in
+2026-03-13,Bread,Bakery,70,40,228,Walk-in
+2026-03-13,Rice,Grocery,54,60,229,Regular
+2026-03-13,Eggs,Dairy,60,6,233,Walk-in
+2026-03-13,Sugar,Grocery,72,45,230,Walk-in
+2026-03-13,Oil,Grocery,66,120,227,Regular
+2026-03-13,Biscuits,Snacks,59,20,231,Regular
+2026-03-13,Soap,Personal Care,54,35,238,Walk-in
+2026-03-13,Tea,Beverages,70,80,220,Regular
+2026-03-13,Coffee,Beverages,67,150,224,Walk-in
+2026-03-14,Milk,Dairy,72,50,230,Regular
+2026-03-14,Bread,Bakery,62,40,230,Walk-in
+2026-03-14,Rice,Grocery,70,60,215,Regular
+2026-03-14,Eggs,Dairy,64,6,231,Regular
+2026-03-14,Sugar,Grocery,62,45,229,Regular
+2026-03-14,Oil,Grocery,69,120,217,Regular
+2026-03-14,Biscuits,Snacks,72,20,230,Regular
+2026-03-14,Soap,Personal Care,60,35,235,Regular
+2026-03-14,Tea,Beverages,63,80,216,Regular
+2026-03-14,Coffee,Beverages,65,150,228,Walk-in
+2026-03-15,Milk,Dairy,67,50,221,Regular
+2026-03-15,Bread,Bakery,69,40,224,Walk-in
+2026-03-15,Rice,Grocery,68,60,212,Walk-in
+2026-03-15,Eggs,Dairy,58,6,214,Regular
+2026-03-15,Sugar,Grocery,68,45,215,Regular
+2026-03-15,Oil,Grocery,72,120,220,Walk-in
+2026-03-15,Biscuits,Snacks,78,20,218,Walk-in
+2026-03-15,Soap,Personal Care,72,35,223,Regular
+2026-03-15,Tea,Beverages,67,80,217,Regular
+2026-03-15,Coffee,Beverages,76,150,224,Walk-in
+2026-03-16,Milk,Dairy,73,50,216,Regular
+2026-03-16,Bread,Bakery,76,40,223,Walk-in
+2026-03-16,Rice,Grocery,74,60,211,Regular
+2026-03-16,Eggs,Dairy,78,6,217,Regular
+2026-03-16,Sugar,Grocery,79,45,221,Regular
+2026-03-16,Oil,Grocery,71,120,205,Walk-in
+2026-03-16,Biscuits,Snacks,79,20,225,Walk-in
+2026-03-16,Soap,Personal Care,65,35,210,Regular
+2026-03-16,Tea,Beverages,63,80,206,Regular
+2026-03-16,Coffee,Beverages,67,150,220,Walk-in
+2026-03-17,Milk,Dairy,68,50,213,Regular
+2026-03-17,Bread,Bakery,79,40,207,Walk-in
+2026-03-17,Rice,Grocery,75,60,202,Walk-in
+2026-03-17,Eggs,Dairy,80,6,216,Walk-in
+2026-03-17,Sugar,Grocery,69,45,215,Regular
+2026-03-17,Oil,Grocery,77,120,219,Regular
+2026-03-17,Biscuits,Snacks,68,20,218,Walk-in
+2026-03-17,Soap,Personal Care,74,35,211,Regular
+2026-03-17,Tea,Beverages,77,80,200,Walk-in
+2026-03-17,Coffee,Beverages,63,150,214,Walk-in
+2026-03-18,Milk,Dairy,73,50,201,Walk-in
+2026-03-18,Bread,Bakery,70,40,211,Walk-in
+2026-03-18,Rice,Grocery,76,60,206,Walk-in
+2026-03-18,Eggs,Dairy,69,6,210,Walk-in
+2026-03-18,Sugar,Grocery,77,45,204,Regular
+2026-03-18,Oil,Grocery,66,120,202,Walk-in
+2026-03-18,Biscuits,Snacks,80,20,213,Walk-in
+2026-03-18,Soap,Personal Care,80,35,198,Regular
+2026-03-18,Tea,Beverages,83,80,203,Walk-in
+2026-03-18,Coffee,Beverages,78,150,215,Regular
+2026-03-19,Milk,Dairy,72,50,196,Walk-in
+2026-03-19,Bread,Bakery,76,40,203,Walk-in
+2026-03-19,Rice,Grocery,71,60,209,Regular
+2026-03-19,Eggs,Dairy,75,6,191,Walk-in
+2026-03-19,Sugar,Grocery,72,45,197,Regular
+2026-03-19,Oil,Grocery,73,120,193,Walk-in
+2026-03-19,Biscuits,Snacks,69,20,192,Walk-in
+2026-03-19,Soap,Personal Care,78,35,202,Regular
+2026-03-19,Tea,Beverages,78,80,197,Walk-in
+2026-03-19,Coffee,Beverages,72,150,198,Regular
+2026-03-20,Milk,Dairy,71,50,198,Regular
+2026-03-20,Bread,Bakery,83,40,205,Walk-in
+2026-03-20,Rice,Grocery,73,60,191,Walk-in
+2026-03-20,Eggs,Dairy,84,6,196,Regular
+2026-03-20,Sugar,Grocery,88,45,198,Regular
+2026-03-20,Oil,Grocery,75,120,202,Regular
+2026-03-20,Biscuits,Snacks,75,20,200,Regular
+2026-03-20,Soap,Personal Care,87,35,196,Walk-in
+2026-03-20,Tea,Beverages,85,80,200,Regular
+2026-03-20,Coffee,Beverages,70,150,200,Regular
+2026-03-21,Milk,Dairy,87,50,196,Regular
+2026-03-21,Bread,Bakery,70,40,194,Regular
+2026-03-21,Rice,Grocery,73,60,183,Walk-in
+2026-03-21,Eggs,Dairy,71,6,192,Regular
+2026-03-21,Sugar,Grocery,74,45,198,Walk-in
+2026-03-21,Oil,Grocery,73,120,186,Regular
+2026-03-21,Biscuits,Snacks,72,20,181,Regular
+2026-03-21,Soap,Personal Care,71,35,196,Walk-in
+2026-03-21,Tea,Beverages,89,80,185,Regular
+2026-03-21,Coffee,Beverages,80,150,194,Walk-in
+2026-03-22,Milk,Dairy,80,50,186,Regular
+2026-03-22,Bread,Bakery,80,40,184,Regular
+2026-03-22,Rice,Grocery,91,60,185,Regular
+2026-03-22,Eggs,Dairy,77,6,182,Walk-in
+2026-03-22,Sugar,Grocery,80,45,187,Regular
+2026-03-22,Oil,Grocery,77,120,183,Walk-in
+2026-03-22,Biscuits,Snacks,80,20,186,Walk-in
+2026-03-22,Soap,Personal Care,89,35,184,Walk-in
+2026-03-22,Tea,Beverages,88,80,183,Walk-in
+2026-03-22,Coffee,Beverages,90,150,183,Walk-in
+2026-03-23,Milk,Dairy,82,50,185,Walk-in
+2026-03-23,Bread,Bakery,74,40,183,Walk-in
+2026-03-23,Rice,Grocery,81,60,178,Walk-in
+2026-03-23,Eggs,Dairy,74,6,185,Walk-in
+2026-03-23,Sugar,Grocery,77,45,189,Regular
+2026-03-23,Oil,Grocery,80,120,189,Regular
+2026-03-23,Biscuits,Snacks,76,20,171,Regular
+2026-03-23,Soap,Personal Care,86,35,178,Regular
+2026-03-23,Tea,Beverages,80,80,190,Regular
+2026-03-23,Coffee,Beverages,75,150,188,Regular
+2026-03-24,Milk,Dairy,88,50,180,Walk-in
+2026-03-24,Bread,Bakery,84,40,169,Regular
+2026-03-24,Rice,Grocery,89,60,166,Regular
+2026-03-24,Eggs,Dairy,76,6,173,Walk-in
+2026-03-24,Sugar,Grocery,82,45,173,Walk-in
+2026-03-24,Oil,Grocery,86,120,167,Regular
+2026-03-24,Biscuits,Snacks,78,20,180,Walk-in
+2026-03-24,Soap,Personal Care,81,35,179,Regular
+2026-03-24,Tea,Beverages,90,80,167,Regular
+2026-03-24,Coffee,Beverages,79,150,172,Regular
+2026-03-25,Milk,Dairy,83,50,170,Regular
+2026-03-25,Bread,Bakery,94,40,177,Regular
+2026-03-25,Rice,Grocery,92,60,161,Walk-in
+2026-03-25,Eggs,Dairy,90,6,173,Walk-in
+2026-03-25,Sugar,Grocery,95,45,171,Walk-in
+2026-03-25,Oil,Grocery,98,120,172,Regular
+2026-03-25,Biscuits,Snacks,93,20,172,Walk-in
+2026-03-25,Soap,Personal Care,79,35,167,Walk-in
+2026-03-25,Tea,Beverages,85,80,172,Walk-in
+2026-03-25,Coffee,Beverages,92,150,162,Regular
+2026-03-26,Milk,Dairy,83,50,174,Walk-in
+2026-03-26,Bread,Bakery,94,40,164,Regular
+2026-03-26,Rice,Grocery,99,60,172,Walk-in
+2026-03-26,Eggs,Dairy,81,6,155,Regular
+2026-03-26,Sugar,Grocery,85,45,162,Walk-in
+2026-03-26,Oil,Grocery,97,120,156,Walk-in
+2026-03-26,Biscuits,Snacks,81,20,172,Regular
+2026-03-26,Soap,Personal Care,83,35,158,Walk-in
+2026-03-26,Tea,Beverages,82,80,160,Regular
+2026-03-26,Coffee,Beverages,98,150,159,Regular
+2026-03-27,Milk,Dairy,96,50,155,Regular
+2026-03-27,Bread,Bakery,96,40,162,Walk-in
+2026-03-27,Rice,Grocery,95,60,154,Walk-in
+2026-03-27,Eggs,Dairy,86,6,166,Walk-in
+2026-03-27,Sugar,Grocery,92,45,165,Walk-in
+2026-03-27,Oil,Grocery,99,120,157,Regular
+2026-03-27,Biscuits,Snacks,101,20,155,Regular
+2026-03-27,Soap,Personal Care,86,35,168,Regular
+2026-03-27,Tea,Beverages,97,80,165,Regular
+2026-03-27,Coffee,Beverages,87,150,157,Regular
+2026-03-28,Milk,Dairy,102,50,152,Regular
+2026-03-28,Bread,Bakery,88,40,148,Regular
+2026-03-28,Rice,Grocery,102,60,161,Walk-in
+2026-03-28,Eggs,Dairy,90,6,159,Regular
+2026-03-28,Sugar,Grocery,99,45,162,Regular
+2026-03-28,Oil,Grocery,89,120,155,Regular
+2026-03-28,Biscuits,Snacks,85,20,157,Regular
+2026-03-28,Soap,Personal Care,86,35,154,Walk-in
+2026-03-28,Tea,Beverages,100,80,160,Regular
+2026-03-28,Coffee,Beverages,98,150,148,Walk-in
+2026-03-29,Milk,Dairy,92,50,141,Regular
+2026-03-29,Bread,Bakery,88,40,152,Walk-in
+2026-03-29,Rice,Grocery,90,60,157,Walk-in
+2026-03-29,Eggs,Dairy,95,6,144,Regular
+2026-03-29,Sugar,Grocery,105,45,144,Walk-in
+2026-03-29,Oil,Grocery,102,120,157,Walk-in
+2026-03-29,Biscuits,Snacks,89,20,140,Regular
+2026-03-29,Soap,Personal Care,104,35,160,Walk-in
+2026-03-29,Tea,Beverages,98,80,158,Walk-in
+2026-03-29,Coffee,Beverages,105,150,140,Regular
+2026-03-30,Milk,Dairy,102,50,142,Regular
+2026-03-30,Bread,Bakery,89,40,142,Walk-in
+2026-03-30,Rice,Grocery,91,60,149,Regular
+2026-03-30,Eggs,Dairy,93,6,142,Walk-in
+2026-03-30,Sugar,Grocery,103,45,144,Regular
+2026-03-30,Oil,Grocery,104,120,145,Regular
+2026-03-30,Biscuits,Snacks,100,20,146,Regular
+2026-03-30,Soap,Personal Care,90,35,142,Walk-in
+2026-03-30,Tea,Beverages,89,80,145,Walk-in
+2026-03-30,Coffee,Beverages,104,150,150,Walk-in

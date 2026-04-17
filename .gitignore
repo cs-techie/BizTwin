@@ -1,0 +1,12 @@
+node_modules/
+dist/
+.env
+.env.local
+.env.production.local
+.DS_Store
+*.log
+.vite/
+coverage/
+.nyc_output/
+.eslintcache
+.prettierignore
